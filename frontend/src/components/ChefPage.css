@@ -1,0 +1,127 @@
+.chef-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-image: url('Screenshot 2025-04-03 150601.png'); /* Your background image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    color: black;
+}
+
+.page-title {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: white;
+    font-family: sans-serif;
+}
+
+.chef-form {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+}
+
+.upload-container {
+    display: flex;
+    align-items: flex-start;
+}
+
+.upload-image-container {
+    width: 100%;
+    aspect-ratio: 1;
+    max-width: 150px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 15px curve #ccc;
+    margin-right: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.uploaded-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-upload {
+    opacity: 0;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+}
+
+.recipe-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.input-box {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+}
+
+.input-box::placeholder {
+    color: black;
+}
+
+.instructions-container {
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.instructions-box {
+    width: 100%;
+    height: 500px;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    resize: none;
+    background-color: white;
+    color: black;
+}
+
+.submit-button {
+    padding: 10px;
+    font-size: 16px;
+    background-color: #5e4daa;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #5b6eae;
+}
+
+.back-button {
+    align-self: flex-start;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.back-button:hover {
+    background-color: #555;
+}
